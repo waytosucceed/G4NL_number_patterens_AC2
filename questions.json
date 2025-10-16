@@ -1,0 +1,117 @@
+[
+  {
+    "questionNo": "Q1",
+    "question": "Which of these is not a correct addition or subtraction pattern?",
+    "options": [
+      "10, 20, 30, 40 (Rule: +10)",
+      "90, 80, 70, 60 (Rule: –10)",
+      "50, 60, 80, 90 (Rule: +10)",
+      "200, 180, 160, 140 (Rule: –20)"
+    ],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q2",
+    "question": "Pattern: 78, 93, 108, __, 138.<br> Which number is missing?",
+    "options": [
+      "123",
+      "124",
+      "125",
+      "126"
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q3",
+    "question": "Pattern: 100, 90, 95, 85, 90, 80, __. <br>What comes next?",
+    "options": [
+      "85",
+      "75",
+      "95",
+      "70"
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q4",
+    "question": "A number pattern starts at 500.<br> Rule: Subtract 50 each time.<br> What is the 8th term?",
+    "options": [
+      "100",
+      "150",
+      "200",
+      "250"
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q5",
+    "question": "<div style='display:flex'><div style='width:50%'>When a number is put into the machine below, a different number  comes out. If 2 goes in, 4 comes out. If 4 goes in, 8 comes out. If 5 goes  in, 10 comes out. Number Machine Input 8 ? Output If 8 goes in, what number should come out?</div><div style='width:50%'><img width='90%' src='./question/1.png'></div></div>",
+    "options": [
+      "32",
+      "24",
+      "16",
+      "12"
+    ],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q6",
+    "question": "Which number comes next:<br> 2, 4, 8, 14, 22, ___",
+    "options": ["30", "32", "34", "36"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q7",
+    "question": "Complete the pattern:<br> 100, 90, 81, 73, ___",
+    "options": ["66", "65", "64", "63"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q8",
+    "question": "Find the missing number:<br> 5, 9, 14, 20, ___",
+    "options": ["25", "26", "27", "28"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q9",
+    "question": "Which is the next term?<br> 1, 2, 4, 7, 11, ___",
+    "options": ["16", "17", "18", "15"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q10",
+    "question": "Find the missing number:<br> 90, 81, 73, 66, ___",
+    "options": ["60", "59", "58", "57"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q11",
+    "question": "Find the missing number:<br> 100, 97, 91, 82, ___",
+    "options": ["70", "71", "72", "73"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q12",
+    "question": "Find the missing number:<br> 200, 195, 187, 176, ___",
+    "options": ["162", "163", "164", "165"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q13",
+    "question": "Find the rule and next term:<br> 30, 28, 24, 18, ___",
+    "options": ["8", "9", "10", "12"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q14",
+    "question": "Which number is next:<br> 9, 14, 20, 27, ___",
+    "options": ["33", "34", "35", "36"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q15",
+    "question": "Find the missing number:<br> 4, 9, 15, 22, 30, ___",
+    "options": ["37", "38", "39", "40"],
+    "correct": 2
+  }
+]
